@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Local logs / OS / IDE
+*.jsonl
+.DS_Store
+Thumbs.db
